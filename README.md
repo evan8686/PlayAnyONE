@@ -1,5 +1,7 @@
 # PlayAnyONE — 防止你的 The ONE 智能钢琴吃灰，第三方曲谱随意弹
 
+简体中文 | [English](README.en.md)
+
 **PlayAnyONE（TheONE Sing 第三方曲谱亮灯跟弹）** —— 导入你手上的 MusicXML / MIDI 曲谱，
 通过蓝牙连上 The ONE 智能钢琴，琴键亮灯带你弹。不会看谱也能弹。
 
