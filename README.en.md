@@ -4,7 +4,7 @@
 
 **PlayAnyONE (light-guided follow-along for third-party scores on the TheONE Sing)** — import your own MusicXML / MIDI scores, connect to your The ONE smart piano over Bluetooth, and let the key lights guide your playing. No sheet-music reading required.
 
-> Unofficial project. Not affiliated with or endorsed by The ONE.
+> Unofficial project. Not affiliated with or endorsed by The ONE (theonemusic.com).
 
 > Note: the app interface is currently in Chinese. An English UI is on the roadmap — issues and pull requests are welcome.
 
