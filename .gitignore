@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.playanyone.json
+.theone_sing_app.json
